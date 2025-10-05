@@ -1,0 +1,206 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+ body {
+     font-family: 'Comic Sans MS', 'Arial', sans-serif;
+     background: linear-gradient(to bottom, #ffccf9, #ffecd1);
+     color: #5a4a42;
+     min-height: 100vh;
+}
+/* Header */
+ header {
+     background: #ff9a9e;
+     padding: 30px;
+     text-align: center;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+ h1 {
+     font-size: 48px;
+     color: white;
+     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+     margin-bottom: 10px;
+}
+ .subtitle {
+     font-size: 20px;
+     color: #fff5f5;
+}
+/* Navigation */
+ nav {
+     background: #fad0c4;
+     padding: 15px;
+     text-align: center;
+     position: sticky;
+     top: 0;
+     z-index: 100;
+}
+ nav a {
+     color: #8b5a3c;
+     text-decoration: none;
+     margin: 0 20px;
+     font-size: 18px;
+     padding: 8px 15px;
+     border-radius: 25px;
+     transition: all 0.3s;
+}
+ nav a:hover {
+     background: white;
+     color: #ff9a9e;
+}
+/* Hero Section */
+ .hero {
+     padding: 60px 20px;
+     text-align: center;
+     max-width: 1200px;
+     margin: 0 auto;
+}
+ .hero h2 {
+     font-size: 36px;
+     color: #ff6b6b;
+     margin-bottom: 20px;
+}
+ .hero p {
+     font-size: 20px;
+     line-height: 1.6;
+     margin-bottom: 40px;
+}
+ .hero-image {
+     width: 100%;
+     max-width: 600px;
+     height: 400px;
+     margin: 0 auto;
+     background-image: url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800');
+     background-size: cover;
+     background-position: center;
+     border-radius: 30px;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+/* Katzen Galerie */
+ .gallery {
+     padding: 60px 20px;
+     background: rgba(255, 255, 255, 0.7);
+}
+ .gallery h2 {
+     text-align: center;
+     font-size: 36px;
+     color: #ff6b6b;
+     margin-bottom: 40px;
+}
+ .cat-grid {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+     gap: 30px;
+     max-width: 1200px;
+     margin: 0 auto;
+}
+ .cat-card {
+     background: white;
+     border-radius: 20px;
+     overflow: hidden;
+     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+     transition: transform 0.3s;
+}
+ .cat-card:hover {
+     transform: translateY(-10px);
+}
+ .cat-image {
+     width: 100%;
+     height: 250px;
+     object-fit: cover;
+}
+ .cat-info {
+     padding: 20px;
+}
+ .cat-name {
+     font-size: 24px;
+     color: #ff9a9e;
+     margin-bottom: 10px;
+}
+ .cat-description {
+     color: #8b5a3c;
+     line-height: 1.5;
+}
+/* Fun Facts Section */
+ .fun-facts {
+     padding: 60px 20px;
+     max-width: 1000px;
+     margin: 0 auto;
+}
+ .fun-facts h2 {
+     text-align: center;
+     font-size: 36px;
+     color: #ff6b6b;
+     margin-bottom: 40px;
+}
+ .fact-box {
+     background: white;
+     padding: 30px;
+     margin-bottom: 20px;
+     border-radius: 20px;
+     border-left: 5px solid #ff9a9e;
+     box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+ .fact-number {
+     display: inline-block;
+     background: #fad0c4;
+     color: #ff6b6b;
+     width: 40px;
+     height: 40px;
+     text-align: center;
+     line-height: 40px;
+     border-radius: 50%;
+     font-weight: bold;
+     margin-right: 15px;
+}
+/* Footer */
+ footer {
+     background: #ff9a9e;
+     color: white;
+     padding: 40px 20px;
+     text-align: center;
+     margin-top: 60px;
+}
+ footer h3 {
+     font-size: 24px;
+     margin-bottom: 15px;
+}
+ .paw-prints {
+     font-size: 30px;
+     margin: 20px 0;
+}
+ footer p {
+     font-size: 16px;
+     opacity: 0.9;
+}
+/* Responsive Design */
+ @media (max-width: 768px) {
+     h1 {
+         font-size: 36px;
+    }
+     nav a {
+         margin: 0 10px;
+         font-size: 16px;
+    }
+     .hero h2, .gallery h2, .fun-facts h2 {
+         font-size: 28px;
+    }
+     .cat-grid {
+         grid-template-columns: 1fr;
+    }
+}
+/* Kleine Animationen */
+ @keyframes float {
+     0% {
+         transform: translateY(0px);
+    }
+     50% {
+         transform: translateY(-10px);
+    }
+     100% {
+         transform: translateY(0px);
+    }
+}
+ .float-animation {
+     animation: float 3s ease-in-out infinite;
+}
